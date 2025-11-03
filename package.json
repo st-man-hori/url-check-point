@@ -1,0 +1,25 @@
+{
+  "name": "url-check-point",
+  "version": "1.0.0",
+  "description": "Chrome extension to show popups on specific URLs",
+  "type": "module",
+  "scripts": {
+    "dev": "vite build --watch --mode development",
+    "build": "tsc && vite build && npm run postbuild",
+    "postbuild": "test -f dist/style.css && mv dist/style.css dist/content.css || true",
+    "preview": "vite preview"
+  },
+  "keywords": ["chrome-extension", "popup", "url-reminder"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/chrome": "^0.0.268",
+    "@types/node": "^20.12.7",
+    "typescript": "^5.4.5",
+    "vite": "^5.2.10",
+    "vite-plugin-static-copy": "^1.0.5"
+  },
+  "dependencies": {
+    "sweetalert2": "^11.10.8"
+  }
+}
